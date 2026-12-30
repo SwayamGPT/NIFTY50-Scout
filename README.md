@@ -129,3 +129,7 @@ The fallback list was last revised in November 2026 from index changes known up 
 - Added: SBILIFE, SHRIRAMFIN, TRENT, BEL, ETERNAL (formerly Zomato), JIOFIN,
   INDIGO, MAXHEALTH, and TMPV (Tata Motors Passenger Vehicles).
 - Any index changes after late 2025 are not reflected.
+
+## License
+
+Copyright (c) Swayam Gupta. Source-available and free to use for any purpose. You may change your own copy and send pull requests, but you may not copy the code into another project or use it to build a clone. See [LICENSE](LICENSE) for the full terms.
